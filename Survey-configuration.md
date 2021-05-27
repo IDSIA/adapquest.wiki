@@ -146,10 +146,47 @@ This filed is an array of the following structure:
 - `"randomAnswers"`: just a flag to signal that the answers should be posed in a random order.
 - `"answers"`: list of answers with their `"text"`s and `"state"`. The `"state"` refers to the index of the state for the variable of this question in the model.
 
-### Model field
+### Model and ModelData field
 
-- `""`: 
+These two fields are mutually exclusive: the tool prioritize the `"modelData"` field, if not found will use the `"model"` field.
 
-### ModelData Field
+The content of `"modelData"` is just a string in UAI format describing the model. The usual way to produce this string, given a CreMA's `DAGModel`, is the following:
 
-- `""`: 
+```java
+String modelData = String.join("\n", new BayesUAIWriter(bn, "").serialize());
+```
+
+The content of the `"model"` field is instead a declarative description fo the model with the following self-explanatory object:
+
+```json
+"model": {
+  "variables": [
+    {
+      "name": "A",
+      "states": 2,
+      "data": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "name": "M",
+      "states": 2,
+      "parents": [
+        "A"
+      ],
+      "data": [
+        0.4,
+        0.6,
+        0.6,
+        0.4
+      ]
+    },
+    ...
+  ]
+}
+```
+
+In the `"parents"` array you need to put the *name* of the parent variable.
+
+_Note: if you use the `"modelData"` field you need to put the `"variable"` field for `question` and `skills`, since you don't have the name of the model's variables; instead with the `"model"` you need to use the `"name"` field since you don't have the index (built at runtime) of the variables._
