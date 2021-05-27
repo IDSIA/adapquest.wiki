@@ -19,4 +19,4 @@ The installation of the library can be done using Maven. From the root directory
 mvn clean install -f AdapQuestExchange
 ```
 
-For an example of implementation, check the [Tool](https://github.com/IDSIA/adapquest/blob/master/AdapQuestExperiments/src/main/java/ch/idsia/adaptive/experiments/Tool.java).
+For an example of implementation, check the [Tool](https://github.com/IDSIA/adapquest/blob/master/AdapQuestExperiments/src/main/java/ch/idsia/adaptive/experiments/Tool.java) class.
