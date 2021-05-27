@@ -44,8 +44,18 @@ As reference, consider the content of the [data folder](https://github.com/IDSIA
 
 We have 4 mandatory field to fill and one optional:
 
-- `"survey"`:
-- `"skills"`:
-- `"questions"`:
-- `"model"`:
-- (opt.) `"modelData"`:
+- `"survey"`: this contains all the configuration, parameters, thresholds, and descriptions relative to the survey.
+- `"skills"`: this is a list of all the nodes in the models that the adaptive engine will optimize for. 
+- `"questions"`: this is a list of all the questions available.
+- `"model"`: this field is a description of the [CreMA](https://github.com/IDSIA/crema) model used by the adaptive engine.
+- (opt.) `"modelData"`: if the `"model"` filed is set to `null`, this field will be used. This is a model written in UAI form. The string to put there can also be produced using the [CreMA](https://github.com/IDSIA/crema) library.
+
+### Survey field
+
+### Skills field
+
+### Questions field
+
+### Model field
+
+### ModelData Field
