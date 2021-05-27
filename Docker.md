@@ -15,4 +15,4 @@ In our case we are using `Postgres`. The database is configured with a standard 
 
 For the backend service, other than all the configuration parameters to connect to the remote database, a `MAGIC_API_KEY` is required. Check the [[Remote API Key]] page for more details on this feature.
 
-Check the [[Environment Variable]] page for other useful configuration parameters.
+Check the [[Environment Variables]] page for other useful configuration parameters.
