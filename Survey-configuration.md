@@ -54,6 +54,8 @@ We have 4 mandatory field to fill and one optional:
 
 ### Survey field
 
+This field is an object with many fields. We can collect these fields in three groups.
+
 Generic fields:
 
 - `"language"`: language identifier for the survey.
@@ -83,7 +85,27 @@ Questions control fields:
 
 ### Skills field
 
-- `""`: 
+This filed is an array of the following structure:
+
+```json
+{
+  "name": "A",
+  "states": [
+    {
+     "name": "low",
+     "value": 0
+    },
+    {
+     "name": "high",
+     "value": 1
+    }
+  ]
+}
+```
+
+In this case we are describing a skill named `A` with two states: `low` with an index of `0` and `high` with an index of `1`.
+
+The `value` field is in direct connection with the model, so these values must be consistent with them defined in the model.
 
 ### Questions field
 
