@@ -38,7 +38,7 @@ While the first two ways are explained within the code Javadoc, here we will exp
 
 As reference, consider the content of the [data folder](https://github.com/IDSIA/adapquest/tree/master/AdapQuestBackend/data) in the backend module. Remember that the structure of the JSON is exactly what you would achieve by dumping the structure of object build using the [[Exchange Library]].
 
-
+It is strongly suggested to read first the [[Model structure]] page in order to better understand all the parameters and keyword used in the following section.
 
 ## Basic structure
 
@@ -51,6 +51,39 @@ We have 4 mandatory field to fill and one optional:
 - (opt.) `"modelData"`: if the `"model"` filed is set to `null`, this field will be used. This is a model written in UAI form. The string to put there can also be produced using the [CreMA](https://github.com/IDSIA/crema) library.
 
 ### Survey field
+
+Generic fields:
+
+- `"language"`: language identifier for the survey.
+- `"description"`: a textual description of the survey.
+- `"accessCode"`: unique identifier. This will be used in the url to initialize a new survey session.
+- `"duration"`: maximum time to perform the survey.
+
+Adaptive control fields:
+
+- `"adaptive"`: set to `true` if you want to use the adaptive engine.
+- `"simple"`: set this to `true` if there is no direct connection in the model between questions and skills.
+- `"randomQuestions"`: (non-adaptive) if `true`, the questions are asked in a random order.
+- `"skillOrder"`: force the adaptive engine to ask questions connected to the skills and specified in the given order. It is used to avoid jumping between questions of different arguments.
+- `"mixedSkillOrder"`: `false` if `"skillOrder"` is set, otherwise `true`.
+- `"scoring"`: set the type of score to use for the search of the next question. Current valid values are `entropy` (default) and `mode`.
+
+Questions control fields:
+
+- `"questionPerSkillMin"`: force the system to always consider valid a skill until this number of question of this skill has been answered. Each skill has its own count.
+- `"questionPerSkillMax"`: force the system to stop asking questions of a skill after this value has been reaced. Each skill has its own count.
+- `"entropyLowerThreshold"`: 
+- `"globalMeanEntropyLowerThreshold"`: 
+- `"questionTotalMin"`: 
+- `"questionTotalMax"`: 
+- `""`: 
+- `""`: 
+- `""`: 
+- `""`: 
+- `""`: 
+- `""`: 
+- `""`: 
+
 
 ### Skills field
 
