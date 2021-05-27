@@ -34,4 +34,18 @@ The configuration of the survey can be done in multiple ways:
 - via code by using, in Java, the `Exchange` library with the [[Remote API Key]]; or
 - by putting a JSON for each survey in a folder called `/data` in the work directory of the backend.
 
-While the first two ways are explained within the code Javadoc, here we will expain how to build a compatible JSON file.
+While the first two ways are explained within the code Javadoc, here we will explain how to build a compatible JSON file.
+
+As reference, consider the content of the [data folder](https://github.com/IDSIA/adapquest/tree/master/AdapQuestBackend/data) in the backend module. Remember that the structure of the JSON is exactly what you would achieve by dumping the structure of object build using the [[Exchange Library]].
+
+
+
+## Basic structure
+
+We have 4 mandatory field to fill and one optional:
+
+- `"survey"`:
+- `"skills"`:
+- `"questions"`:
+- `"model"`:
+- (opt.) `"modelData"`:
