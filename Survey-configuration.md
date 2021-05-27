@@ -109,7 +109,42 @@ The `value` field is in direct connection with the model, so these values must b
 
 ### Questions field
 
-- `""`: 
+This filed is an array of the following structure:
+
+```json
+{
+  "skill": "A",
+  "question": "Question 1",
+  "explanation": "Question of low interest",
+  "name": "L",
+  "variable": 1,
+  "weight": 0,
+  "mandatory": false,
+  "example": false,
+  "randomAnswers": false,
+  "answers": [
+    {
+      "text": "a",
+      "state": 0
+    },
+    {
+      "text": "b",
+      "state": 1
+    },
+  ]
+}
+```
+
+- `"skill"`: name of the skill that this question refers to.
+- `"question"`: string containing the text for the question.
+- `"explanation"`: additional string for an explanation of the question.
+- `"name"`: name of the variable in the model associated with this question.
+- `"variable"`: index of the variable in the model associated with this question. This is optional if the field `"name"` is set.
+- `"weight"`: points given to the answer (not used).
+- `"mandatory"`: if true, this question will be asked before the adaptive engine starts.
+- `"example"`: different kind of mandatory question; if true, answer to this question is not considered.
+- `"randomAnswers"`: just a flag to signal that the answers should be posed in a random order.
+- `"answers"`: list of answers with their `"text"`s and `"state"`. The `"state"` refers to the index of the state for the variable of this question in the model.
 
 ### Model field
 
