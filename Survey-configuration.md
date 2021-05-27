@@ -36,7 +36,9 @@ The configuration of the survey can be done in multiple ways:
 
 While the first two ways are explained within the code Javadoc, here we will explain how to build a compatible JSON file.
 
-As reference, consider the content of the [data folder](https://github.com/IDSIA/adapquest/tree/master/AdapQuestBackend/data) in the backend module. Remember that the structure of the JSON is exactly what you would achieve by dumping the structure of object build using the [[Exchange Library]].
+As reference, consider the content of the [data folder](https://github.com/IDSIA/adapquest/tree/master/AdapQuestBackend/data) in the backend module. 
+
+_Note: Consider that the structure of the JSON is exactly what you would achieve by dumping the structure of object build using the [[Exchange Library]]._
 
 It is strongly suggested to read first the [[Model structure]] page in order to better understand all the parameters and keyword used in the following section.
 
@@ -71,24 +73,26 @@ Adaptive control fields:
 Questions control fields:
 
 - `"questionPerSkillMin"`: force the system to always consider valid a skill until this number of question of this skill has been answered. Each skill has its own count.
+- `"questionTotalMin"`: force the system to always consider valid any skill until this number of question total has been answered.
+- `"questionTotalMax"`: force the system to stop when this number of question total has been answered.
 - `"questionPerSkillMax"`: force the system to stop asking questions of a skill after this value has been reaced. Each skill has its own count.
-- `"entropyLowerThreshold"`: 
-- `"globalMeanEntropyLowerThreshold"`: 
-- `"questionTotalMin"`: 
-- `"questionTotalMax"`: 
-- `""`: 
-- `""`: 
-- `""`: 
-- `""`: 
-- `""`: 
-- `""`: 
-- `""`: 
-
+- `"scoreUpperThreshold"`: set a stop threshold for the score, it consider the skill completed when above this value.
+- `"scoreLowerThreshold"`: set a stop threshold for the score, it consider the skill completed when below this value.
+- `"globalMeanScoreUpperThreshold"`: set a stop threshold for the mean score across the skills, it consider the survey completed when above this value.
+- `"globalMeanScoreLowerThreshold"`: set a stop threshold for the mean score across the skills, it consider the survey completed when below this value.
 
 ### Skills field
 
+- `""`: 
+
 ### Questions field
+
+- `""`: 
 
 ### Model field
 
+- `""`: 
+
 ### ModelData Field
+
+- `""`: 
