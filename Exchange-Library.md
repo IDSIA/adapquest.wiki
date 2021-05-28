@@ -27,3 +27,5 @@ For an example on how to communicate using the library to a remote backend, chec
 If you are more interested in run experiments on a local machine, without all the burden from the http calls, it is also possible to integrate the whole backend and use the adaptive engine without the need to use teh exchange library or make requests. 
 
 For an example, check the [AlloyAdaptiveExperimentLocal](/IDSIA/adapquest/blob/dev/AdapQuestExperiments/src/test/java/ch/idsia/adaptive/experiments/alloy/AlloyAdaptiveExperimentLocal.java) class.
+
+*Note: Always consider the [[Survey cycle]] when performing the experiments.*
