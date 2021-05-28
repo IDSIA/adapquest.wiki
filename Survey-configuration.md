@@ -50,7 +50,7 @@ We have 4 mandatory field to fill and one optional:
 - `"skills"`: this is a list of all the nodes in the models that the adaptive engine will optimize for. 
 - `"questions"`: this is a list of all the questions available.
 - `"model"`: this field is a description of the [CreMA](https://github.com/IDSIA/crema) model used by the adaptive engine.
-- (opt.) `"modelData"`: if the `"model"` filed is set to `null`, this field will be used. This is a model written in UAI form. The string to put there can also be produced using the [CreMA](https://github.com/IDSIA/crema) library.
+- (opt.) `"modelData"`: if the `"model"` filed is set to `null`, this field will be used. This is a model written in UAI form. The string to put there can also be produced using the [CreMA](https://github.com/IDSIA/crema) library (see [Model and ModelData field](#model-and-modeldata-field)).
 
 ### Survey field
 
