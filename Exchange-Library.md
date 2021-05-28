@@ -15,3 +15,15 @@ om.writeValue(new File("adaptive.questionnaire.json"), structure);
 ```
 
 And [send](/IDSIA/adapquest/blob/master/AdapQuestExperiments/src/main/java/ch/idsia/adaptive/experiments/Tool.java#L204) it to a remote backend.
+
+
+# Requests and responses
+
+For an example on how to communicate using the library to a remote backend, check the [Tool](IDSIA/adapquest/blob/master/AdapQuestExperiments/src/main/java/ch/idsia/adaptive/experiments/Tool.java) class. This class uses an `HttpClient` object to send and receive data to and from the remote backend.
+
+
+# Integrated experiments
+
+If you are more interested in run experiments on a local machine, without all the burden from the http calls, it is also possible to integrate the whole backend and use the adaptive engine without the need to use teh exchange library or make requests. 
+
+For an example, check the [AlloyAdaptiveExperimentLocal](/IDSIA/adapquest/blob/dev/AdapQuestExperiments/src/test/java/ch/idsia/adaptive/experiments/alloy/AlloyAdaptiveExperimentLocal.java) class.
