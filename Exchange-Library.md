@@ -28,4 +28,4 @@ If you are more interested in run experiments on a local machine, without all th
 
 For an example, check the [AlloyAdaptiveExperimentLocal](/IDSIA/adapquest/blob/dev/AdapQuestExperiments/src/test/java/ch/idsia/adaptive/experiments/alloy/AlloyAdaptiveExperimentLocal.java) class.
 
-*Note: Always consider the [[Survey cycle]] when performing the experiments.*
+*Note: Always consider the [[Adaptive Engine]] when performing the experiments.*
