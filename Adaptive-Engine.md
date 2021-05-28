@@ -1,10 +1,8 @@
 The adaptive engine applied to a survey can be explained with the following pseudo-code:
 
 ```python
-# given a survey s
-s := survey()
-# and a user u
-u := user()
+s := survey()  # given a survey s
+u := user()    # and a user u
 
 s.init()
 
