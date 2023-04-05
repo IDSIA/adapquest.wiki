@@ -17,3 +17,18 @@ Following a list of all the environment variables supported.
 - `DB_SCHEMA`: name of the remote database (default: `adaptive`).
 - `DB_USERNAME`: username for the remote database (default: `ada`).
 - `DB_PASSWORD`: password for the remote database (default: `ada`).
+
+### Context URL configuration
+
+- `SERVER_SERVLET_CONTEXT-PATH`: change the context path of the application (default: `/`).
+
+### Keycloak configuration
+
+- `KEYCLOAK_ENABLED`: If set to `true` use a Keycloak server for authentication (default: `false`).
+- `KEYCLOAK_REALM`: Realm to use for Keycloak authentication.
+- `KEYCLOAK_AUTH_SERVER_URL`: URL to use as authentication server.
+- `KEYCLOAK_RESOURCE`: Name of the client in the Keycloak environment.
+- `KEYCLOAK_PRINCIPAL_ATTRIBUTE`: Principal attribute to use (default: "preferred_username").
+
+- `ADAPQUEST_KEYCLOAK_ROLE`: Role to use for the standard user that will go through the survey (default: `user`).
+- `ADAPQUEST_KEYCLOAK_ADMIN`: Role to use for the administration option (default: `admin`).
